@@ -37,26 +37,31 @@ const showreelVideos = [
     {
         id: 1,
         title: "Documentary Showreel I",
-        url: "https://www.youtube.com/embed/OU8WlwmZt8Y",
+        url: "https://www.youtube.com/embed/Z9240AC_SCA",
     },
     {
         id: 2,
         title: "Documentary Showreel II",
-        url: "https://www.youtube.com/embed/wQHgpZl3jPM",
+        url: "https://www.youtube.com/embed/OU8WlwmZt8Y",
     },
     {
         id: 3,
         title: "Documentary Showreel III",
-        url: "https://www.youtube.com/embed/a9OXIPJvRVY",
+        url: "https://www.youtube.com/embed/wQHgpZl3jPM",
     },
     {
         id: 4,
         title: "Documentary Showreel IV",
-        url: "https://www.youtube.com/embed/ZiQGm-keQMk",
+        url: "https://www.youtube.com/embed/a9OXIPJvRVY",
     },
     {
         id: 5,
         title: "Documentary Showreel V",
+        url: "https://www.youtube.com/embed/ZiQGm-keQMk",
+    },
+    {
+        id: 6,
+        title: "Documentary Showreel VI",
         url: "https://www.youtube.com/embed/ceFGBQ_Ae3Q",
     },
 ];

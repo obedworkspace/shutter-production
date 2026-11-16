@@ -152,6 +152,12 @@ const PortfolioSection = () => {
                                             isLoaded ? "opacity-100 animate-in fade-in duration-500" : "opacity-0"
                                         )}
                                         onLoad={() => handleImageLoad(item.id)}
+                                        onError={(e) => {
+                                            const target = e.currentTarget;
+                                            if (target.src.includes('maxresdefault.jpg')) {
+                                                target.src = target.src.replace('maxresdefault.jpg', 'hqdefault.jpg');
+                                            }
+                                        }}
                                         loading="lazy"
                                     />
 
