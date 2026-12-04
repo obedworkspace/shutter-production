@@ -143,7 +143,7 @@ const HeroCarousel = () => {
             </AnimatePresence>
 
             {/* Content Overlay */}
-            <div className="relative h-full container mx-auto px-4 flex flex-col items-center justify-center text-center text-white z-10 pt-20">
+            <div className="relative h-full container mx-auto px-4 flex flex-col items-center justify-center text-center text-white z-10 pt-32 md:pt-36">
                 <AnimatePresence mode="wait">
                     <motion.div
                         key={currentSlide}

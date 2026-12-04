@@ -75,15 +75,15 @@
     --secondary-foreground: #0c3249;
     --muted: #f8fafc;
     --muted-foreground: #64748b;
-    --accent: #e2e8f0;
-    --accent-foreground: #0c3249;
+    --accent: #f6c343;
+    --accent-foreground: #081B35;
     --destructive: #ef4444;
     --destructive-foreground: #ffffff;
-    --gold: #d4af37;
+    --gold: #F6C343;
     --gold-foreground: #ffffff;
-    --border: #e2e8f0;
-    --input: #e2e8f0;
-    --ring: #0c3249;
+    --border: #0F2D5C;
+    --input: #0F2D5C;
+    --ring: #F6C343;
 }
 
 .dark {

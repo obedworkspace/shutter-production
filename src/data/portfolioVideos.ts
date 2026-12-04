@@ -11,6 +11,87 @@ export interface PortfolioItem {
 
 export const portfolioItems: PortfolioItem[] = [
     {
+        "id": 129,
+        "title": "0A6A0048",
+        "category": "Documentary",
+        "thumbnail": "https://i.ibb.co/wF1BxZ5B/0A6A0048.jpg",
+        "duration": "",
+        "description": "A selection from our documentary portfolio.",
+        "isImage": true
+    },
+    {
+        "id": 130,
+        "title": "DJI-0690-1",
+        "category": "Documentary",
+        "thumbnail": "https://i.ibb.co/B5qbqHF4/DJI-0690-1.jpg",
+        "duration": "",
+        "description": "A selection from our documentary portfolio.",
+        "isImage": true
+    },
+    {
+        "id": 131,
+        "title": "ROBZ4039-1",
+        "category": "Documentary",
+        "thumbnail": "https://i.ibb.co/27YP636S/ROBZ4039-1.jpg",
+        "duration": "",
+        "description": "A selection from our documentary portfolio.",
+        "isImage": true
+    },
+    {
+        "id": 132,
+        "title": "122A8338",
+        "category": "Documentary",
+        "thumbnail": "https://i.ibb.co/7FDVVGV/122A8338.jpg",
+        "duration": "",
+        "description": "A selection from our documentary portfolio.",
+        "isImage": true
+    },
+    {
+        "id": 133,
+        "title": "tri00448-52935783774-o",
+        "category": "Documentary",
+        "thumbnail": "https://i.ibb.co/F4y6L7cW/tri00448-52935783774-o.jpg",
+        "duration": "",
+        "description": "A selection from our documentary portfolio.",
+        "isImage": true
+    },
+    {
+        "id": 134,
+        "title": "122-A7406122-A7406",
+        "category": "Documentary",
+        "thumbnail": "https://i.ibb.co/ksgYcRpd/122-A7406122-A7406.jpg",
+        "duration": "",
+        "description": "A selection from our documentary portfolio.",
+        "isImage": true
+    },
+    {
+        "id": 135,
+        "title": "DJI-20240909165429-0796-D",
+        "category": "Documentary",
+        "thumbnail": "https://i.ibb.co/R4N3rKGd/DJI-20240909165429-0796-D.jpg",
+        "duration": "",
+        "description": "A selection from our documentary portfolio.",
+        "isImage": true
+    },
+    {
+        "id": 136,
+        "title": "122A8492",
+        "category": "Documentary",
+        "thumbnail": "https://i.ibb.co/GQpLM1hP/122A8492.jpg",
+        "duration": "",
+        "description": "A selection from our documentary portfolio.",
+        "isImage": true
+    },
+    {
+        "id": 137,
+        "title": "122A9149",
+        "category": "Documentary",
+        "thumbnail": "https://i.ibb.co/BHN115sq/122A9149.jpg",
+        "duration": "",
+        "description": "A selection from our documentary portfolio.",
+        "isImage": true
+    },
+    {
         "id": 1,
         "title": "",
         "category": "Corporate",
