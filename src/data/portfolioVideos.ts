@@ -11,6 +11,15 @@ export interface PortfolioItem {
 
 export const portfolioItems: PortfolioItem[] = [
     {
+        "id": 137,
+        "title": "122A9149",
+        "category": "Documentary",
+        "thumbnail": "https://i.ibb.co/BHN115sq/122A9149.jpg",
+        "duration": "",
+        "description": "A selection from our documentary portfolio.",
+        "isImage": true
+    },
+    {
         "id": 129,
         "title": "0A6A0048",
         "category": "Documentary",

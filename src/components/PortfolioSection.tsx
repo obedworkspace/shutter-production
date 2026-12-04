@@ -27,14 +27,35 @@ const PortfolioSection = () => {
     };
 
     const filteredItems = portfolioItems.filter(item => {
-        if (activeMediaType === "Motion Graphics") {
-            return item.category === "Motion Graphics";
-        }
         const matchesCategory = item.category === activeCategory;
-        const matchesMediaType = activeMediaType === "Videos" 
-            ? (!item.isImage && item.category !== "Motion Graphics") 
-            : item.isImage;
+        const matchesMediaType = activeMediaType === "Videos" ? !item.isImage : item.isImage;
         return matchesCategory && matchesMediaType;
+    }).filter((item, index, items) => {
+        if (!item.isImage) return true;
+
+        const filename = item.thumbnail
+            .split("/")
+            .pop()
+            ?.split("?")[0]
+            .toLowerCase();
+
+        if (!filename || item.thumbnail.includes("DIRECT_IMAGE_URL_HERE")) return false;
+
+        return items.findIndex(candidate => {
+            if (!candidate.isImage) return false;
+            const candidateFilename = candidate.thumbnail
+                .split("/")
+                .pop()
+                ?.split("?")[0]
+                .toLowerCase();
+            return candidateFilename === filename;
+        }) === index;
+    }).sort((a, b) => {
+        if (activeCategory !== "Documentary" || activeMediaType !== "Pictures") return 0;
+        const aIsFirst = a.thumbnail.includes("122A9149");
+        const bIsFirst = b.thumbnail.includes("122A9149");
+        if (aIsFirst === bIsFirst) return 0;
+        return aIsFirst ? -1 : 1;
     });
     const visibleItems = filteredItems.slice(0, visibleCount);
 
