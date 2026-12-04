@@ -945,7 +945,7 @@ export const portfolioItems: PortfolioItem[] = [
         "duration": "",
         "description": "",
         "isImage": true
-    }
+    },
     {
         "id": 86,
         "title": "",
