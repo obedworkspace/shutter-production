@@ -1244,6 +1244,15 @@ export const portfolioItems: PortfolioItem[] = [
         "isImage": true
     },
     {
+        "id": 150,
+        "title": "",
+        "category": "Motion Graphics",
+        "thumbnail": "https://img.youtube.com/vi/XcB4hXPJW1w/maxresdefault.jpg",
+        "videoUrl": "https://www.youtube.com/embed/XcB4hXPJW1w",
+        "duration": "",
+        "description": "A selection from our motion graphics portfolio."
+    },
+    {
         "id": 137,
         "title": "",
         "category": "Motion Graphics",
