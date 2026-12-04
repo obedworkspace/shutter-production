@@ -785,6 +785,87 @@ export const portfolioItems: PortfolioItem[] = [
         "isImage": true
     },
     {
+        "id": 151,
+        "title": "",
+        "category": "Documentary",
+        "thumbnail": "https://i.ibb.co/ycJdbmHd/0A6A0048.jpg",
+        "duration": "",
+        "description": "",
+        "isImage": true
+    },
+    {
+        "id": 159,
+        "title": "",
+        "category": "Documentary",
+        "thumbnail": "DIRECT_IMAGE_URL_HERE",
+        "duration": "",
+        "description": "",
+        "isImage": true
+    },
+    {
+        "id": 152,
+        "title": "",
+        "category": "Documentary",
+        "thumbnail": "https://i.ibb.co/vxvmB4Bh/ROBZ4039-1.jpg",
+        "duration": "",
+        "description": "",
+        "isImage": true
+    },
+    {
+        "id": 153,
+        "title": "",
+        "category": "Documentary",
+        "thumbnail": "https://i.ibb.co/GjDkkVk/122A8338.jpg",
+        "duration": "",
+        "description": "",
+        "isImage": true
+    },
+    {
+        "id": 154,
+        "title": "",
+        "category": "Documentary",
+        "thumbnail": "https://i.ibb.co/JjGnwk8d/tri00448-52935783774-o.jpg",
+        "duration": "",
+        "description": "",
+        "isImage": true
+    },
+    {
+        "id": 155,
+        "title": "",
+        "category": "Documentary",
+        "thumbnail": "https://i.ibb.co/Q3Fsm2Z5/122-A7406122-A7406.jpg",
+        "duration": "",
+        "description": "",
+        "isImage": true
+    },
+    {
+        "id": 156,
+        "title": "",
+        "category": "Documentary",
+        "thumbnail": "https://i.ibb.co/G39WYDfN/DJI-20240909165429-0796-D.jpg",
+        "duration": "",
+        "description": "",
+        "isImage": true
+    },
+    {
+        "id": 157,
+        "title": "",
+        "category": "Documentary",
+        "thumbnail": "https://i.ibb.co/s9RG1DB3/122A8492.jpg",
+        "duration": "",
+        "description": "",
+        "isImage": true
+    },
+    {
+        "id": 158,
+        "title": "",
+        "category": "Documentary",
+        "thumbnail": "https://i.ibb.co/8nchhL86/122A9149.jpg",
+        "duration": "",
+        "description": "",
+        "isImage": true
+    }
+    {
         "id": 86,
         "title": "",
         "category": "Documentary",
