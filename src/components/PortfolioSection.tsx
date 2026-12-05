@@ -1,7 +1,6 @@
 import { useState, useEffect } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { Play, ChevronLeft, ChevronRight } from "lucide-react";
-import { optimizeImage } from "@/lib/image-optimizer";
 import {
     Dialog,
     DialogContent,
@@ -27,8 +26,12 @@ const PortfolioSection = () => {
     };
 
     const filteredItems = portfolioItems.filter(item => {
-        const matchesCategory = item.category === activeCategory;
-        const matchesMediaType = activeMediaType === "Videos" ? !item.isImage : item.isImage;
+        const matchesCategory = activeMediaType === "Motion Graphics"
+            ? item.category === "Motion Graphics"
+            : item.category === activeCategory;
+        const matchesMediaType = activeMediaType === "Motion Graphics" || activeMediaType === "Videos"
+            ? !item.isImage
+            : item.isImage;
         return matchesCategory && matchesMediaType;
     }).filter((item, index, items) => {
         if (!item.isImage) return true;
@@ -97,48 +100,50 @@ const PortfolioSection = () => {
                     <div className="w-24 h-1.5 bg-gold mx-auto rounded-full mb-12" />
 
                     {/* Media Type Selector (Videos / Pictures / Motion Graphics) */}
-                    <div className="flex flex-wrap justify-center gap-4 mb-8">
+                    <div className="relative flex flex-wrap justify-center gap-4 mb-8">
                         {["Videos", "Pictures", "Motion Graphics"].map((type) => (
-                            <button
-                                key={type}
-                                onClick={() => {
-                                    setActiveMediaType(type);
-                                    setVisibleCount(6);
-                                }}
-                                className={cn(
-                                    "px-6 py-2 rounded-full text-sm font-semibold tracking-wider transition-all duration-300 border cursor-pointer",
-                                    activeMediaType === type
-                                        ? "bg-gold text-black border-gold shadow-md"
-                                        : "bg-transparent text-muted-foreground border-border hover:text-foreground"
-                                )}
-                            >
-                                {type}
-                            </button>
-                        ))}
-                    </div>
-
-                    {/* Category Selector (Videos & Pictures) */}
-                    {activeMediaType !== "Motion Graphics" && (
-                        <div className="flex flex-wrap justify-center gap-4">
-                            {categories.map((category) => (
+                            <div key={type} className="relative group/media">
                                 <button
-                                    key={category}
                                     onClick={() => {
-                                        setActiveCategory(category);
+                                        setActiveMediaType(type);
                                         setVisibleCount(6);
                                     }}
                                     className={cn(
-                                        "px-8 py-3 rounded-full text-sm font-bold tracking-wider transition-all duration-300 border cursor-pointer",
-                                        activeCategory === category
-                                            ? "bg-[#0C3249] text-white border-[#0C3249] shadow-lg shadow-[#0C3249]/20"
-                                            : "bg-transparent text-muted-foreground border-border hover:border-foreground/30 hover:text-foreground"
+                                        "px-6 py-2 rounded-full text-sm font-semibold tracking-wider transition-all duration-300 border cursor-pointer",
+                                        activeMediaType === type
+                                            ? "bg-gold text-black border-gold shadow-md"
+                                            : "bg-transparent text-muted-foreground border-border hover:text-foreground"
                                     )}
                                 >
-                                    {category}
+                                    {type}
                                 </button>
-                            ))}
-                        </div>
-                    )}
+
+                                {type !== "Motion Graphics" && (
+                                    <div className="absolute left-1/2 top-full z-50 mt-3 hidden w-max -translate-x-1/2 flex-nowrap items-center gap-2 rounded-2xl border border-white/10 bg-[#081B35]/95 p-2 shadow-xl backdrop-blur-xl group-hover/media:flex group-focus-within/media:flex">
+                                        {categories.map((category) => (
+                                            <button
+                                                key={category}
+                                                type="button"
+                                                onClick={() => {
+                                                    setActiveMediaType(type);
+                                                    setActiveCategory(category);
+                                                    setVisibleCount(6);
+                                                }}
+                                                className={cn(
+                                                    "whitespace-nowrap rounded-full px-4 py-2 text-xs font-bold uppercase tracking-wider transition-colors",
+                                                    activeCategory === category
+                                                        ? "bg-gold text-black"
+                                                        : "border border-white/10 text-white/80 hover:bg-white/10 hover:text-white"
+                                                )}
+                                            >
+                                                {category}
+                                            </button>
+                                        ))}
+                                    </div>
+                                )}
+                            </div>
+                        ))}
+                    </div>
                 </div>
 
                 {/* Grid */}
@@ -166,8 +171,8 @@ const PortfolioSection = () => {
                                     )}
 
                                     <img
-                                        src={optimizeImage(item.thumbnail, { width: 600, quality: 75 })}
-                                        alt={item.title}
+                                        src={item.thumbnail}
+                                        alt={item.title || item.category}
                                         className={cn(
                                             "w-full h-full object-cover transition-all duration-1000 group-hover:scale-[1.03] z-10",
                                             isLoaded ? "opacity-100 animate-in fade-in duration-500" : "opacity-0"
@@ -180,10 +185,13 @@ const PortfolioSection = () => {
                                             }
                                         }}
                                         loading="lazy"
+                                        style={{ imageRendering: "auto" }}
                                     />
 
                                     {/* Cinematic Overlay */}
-                                    <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/10 to-transparent opacity-80 group-hover:opacity-100 transition-opacity duration-500 z-20" />
+                                    {!item.isImage && (
+                                        <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/10 to-transparent opacity-80 group-hover:opacity-100 transition-opacity duration-500 z-20" />
+                                    )}
 
                                     {/* Center Play Icon */}
                                     {!item.isImage && (
@@ -234,9 +242,10 @@ const PortfolioSection = () => {
                                         {selectedItem && (
                                             selectedItem.isImage ? (
                                                 <img
-                                                    src={optimizeImage(selectedItem.thumbnail, { width: 1200, quality: 80 })}
-                                                    alt={selectedItem.title}
+                                                    src={selectedItem.thumbnail}
+                                                    alt={selectedItem.category}
                                                     className="w-full h-full object-contain"
+                                                    style={{ imageRendering: "auto" }}
                                                 />
                                             ) : (
                                                 <iframe
@@ -279,14 +288,14 @@ const PortfolioSection = () => {
                             </div>
 
                             {/* Project Info Bar */}
-                            {selectedItem && (selectedItem.title || selectedItem.description) && (
+                            {selectedItem && (selectedItem.category || (!selectedItem.isImage && selectedItem.description)) && (
                                 <div className="p-8 bg-zinc-950 text-white">
                                     <div className="flex flex-col md:flex-row md:items-center justify-between gap-4 mb-4">
                                         <div>
                                             <span className="inline-block bg-[#0C3249] text-[10px] font-black uppercase tracking-widest px-2 py-1 rounded-sm mb-2">
                                                 {selectedItem.category}
                                             </span>
-                                            {selectedItem.title && <h2 className="text-3xl font-bold">{selectedItem.title}</h2>}
+                                            {!selectedItem.isImage && selectedItem.title && <h2 className="text-3xl font-bold">{selectedItem.title}</h2>}
                                         </div>
                                         {selectedItem.duration && (
                                             <div className="text-zinc-400 font-mono text-lg">

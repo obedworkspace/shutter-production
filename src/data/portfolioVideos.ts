@@ -10,96 +10,19 @@ export interface PortfolioItem {
 }
 
 export const portfolioItems: PortfolioItem[] = [
-    {
-        "id": 137,
-        "title": "122A9149",
-        "category": "Documentary",
-        "thumbnail": "https://i.ibb.co/BHN115sq/122A9149.jpg",
-        "duration": "",
-        "description": "A selection from our documentary portfolio.",
-        "isImage": true
-    },
-    {
-        "id": 129,
-        "title": "0A6A0048",
-        "category": "Documentary",
-        "thumbnail": "https://i.ibb.co/wF1BxZ5B/0A6A0048.jpg",
-        "duration": "",
-        "description": "A selection from our documentary portfolio.",
-        "isImage": true
-    },
-    {
-        "id": 130,
-        "title": "DJI-0690-1",
-        "category": "Documentary",
-        "thumbnail": "https://i.ibb.co/B5qbqHF4/DJI-0690-1.jpg",
-        "duration": "",
-        "description": "A selection from our documentary portfolio.",
-        "isImage": true
-    },
-    {
-        "id": 131,
-        "title": "ROBZ4039-1",
-        "category": "Documentary",
-        "thumbnail": "https://i.ibb.co/27YP636S/ROBZ4039-1.jpg",
-        "duration": "",
-        "description": "A selection from our documentary portfolio.",
-        "isImage": true
-    },
-    {
-        "id": 132,
-        "title": "122A8338",
-        "category": "Documentary",
-        "thumbnail": "https://i.ibb.co/7FDVVGV/122A8338.jpg",
-        "duration": "",
-        "description": "A selection from our documentary portfolio.",
-        "isImage": true
-    },
-    {
-        "id": 133,
-        "title": "tri00448-52935783774-o",
-        "category": "Documentary",
-        "thumbnail": "https://i.ibb.co/F4y6L7cW/tri00448-52935783774-o.jpg",
-        "duration": "",
-        "description": "A selection from our documentary portfolio.",
-        "isImage": true
-    },
-    {
-        "id": 134,
-        "title": "122-A7406122-A7406",
-        "category": "Documentary",
-        "thumbnail": "https://i.ibb.co/ksgYcRpd/122-A7406122-A7406.jpg",
-        "duration": "",
-        "description": "A selection from our documentary portfolio.",
-        "isImage": true
-    },
-    {
-        "id": 135,
-        "title": "DJI-20240909165429-0796-D",
-        "category": "Documentary",
-        "thumbnail": "https://i.ibb.co/R4N3rKGd/DJI-20240909165429-0796-D.jpg",
-        "duration": "",
-        "description": "A selection from our documentary portfolio.",
-        "isImage": true
-    },
-    {
-        "id": 136,
-        "title": "122A8492",
-        "category": "Documentary",
-        "thumbnail": "https://i.ibb.co/GQpLM1hP/122A8492.jpg",
-        "duration": "",
-        "description": "A selection from our documentary portfolio.",
-        "isImage": true
-    },
-    {
-        "id": 137,
-        "title": "122A9149",
-        "category": "Documentary",
-        "thumbnail": "https://i.ibb.co/BHN115sq/122A9149.jpg",
-        "duration": "",
-        "description": "A selection from our documentary portfolio.",
-        "isImage": true
-    },
+    { "id": 137, "title": "122A9199", "category": "Documentary", "thumbnail": "https://i.ibb.co/hJSRkgp4/122A9199.jpg", "duration": "", "description": "A selection from our documentary portfolio.", "isImage": true },
+    { "id": 138, "title": "122A1026", "category": "Documentary", "thumbnail": "https://i.ibb.co/xtK8skfb/122A1026.jpg", "duration": "", "description": "A selection from our documentary portfolio.", "isImage": true },
+    { "id": 139, "title": "122A1218", "category": "Documentary", "thumbnail": "https://i.ibb.co/rGN6cjv3/122A1218.jpg", "duration": "", "description": "A selection from our documentary portfolio.", "isImage": true },
+    { "id": 140, "title": "tri09493-52932372765-o-1", "category": "Documentary", "thumbnail": "https://i.ibb.co/MkG4W3qC/tri09493-52932372765-o-1.jpg", "duration": "", "description": "A selection from our documentary portfolio.", "isImage": true },
+    { "id": 141, "title": "0A6A0048", "category": "Documentary", "thumbnail": "https://i.ibb.co/DgPVHHQD/0A6A0048.jpg", "duration": "", "description": "A selection from our documentary portfolio.", "isImage": true },
+    { "id": 142, "title": "ROBZ4039-1", "category": "Documentary", "thumbnail": "https://i.ibb.co/x8XhSFhk/ROBZ4039-1.jpg", "duration": "", "description": "A selection from our documentary portfolio.", "isImage": true },
+    { "id": 143, "title": "122A8338", "category": "Documentary", "thumbnail": "https://i.ibb.co/LD5rrX4F/122A8338.jpg", "duration": "", "description": "A selection from our documentary portfolio.", "isImage": true },
+    { "id": 144, "title": "tri00448-52935783774-o", "category": "Documentary", "thumbnail": "https://i.ibb.co/DHMGNP4R/tri00448-52935783774-o.jpg", "duration": "", "description": "A selection from our documentary portfolio.", "isImage": true },
+    { "id": 145, "title": "122-A7406122-A7406", "category": "Documentary", "thumbnail": "https://i.ibb.co/wr8cw6HX/122-A7406122-A7406.jpg", "duration": "", "description": "A selection from our documentary portfolio.", "isImage": true },
+    { "id": 146, "title": "DJI-20240909165429-0796-D", "category": "Documentary", "thumbnail": "https://i.ibb.co/QFmk7cDM/DJI-20240909165429-0796-D.jpg", "duration": "", "description": "A selection from our documentary portfolio.", "isImage": true },
+    { "id": 147, "title": "DJI-0690-1", "category": "Documentary", "thumbnail": "https://i.ibb.co/sdgq4K7p/DJI-0690-1.jpg", "duration": "", "description": "A selection from our documentary portfolio.", "isImage": true },
+    { "id": 148, "title": "122A8492", "category": "Documentary", "thumbnail": "https://i.ibb.co/7NtvY0B3/122A8492.jpg", "duration": "", "description": "A selection from our documentary portfolio.", "isImage": true },
+    { "id": 149, "title": "122A9149", "category": "Documentary", "thumbnail": "https://i.ibb.co/gZCQK8hK/122A9149.jpg", "duration": "", "description": "A selection from our documentary portfolio.", "isImage": true },
     {
         "id": 1,
         "title": "",
@@ -870,87 +793,6 @@ export const portfolioItems: PortfolioItem[] = [
         "title": "",
         "category": "Corporate",
         "thumbnail": "https://i.ibb.co/wFxx52wd/122A0255.jpg",
-        "duration": "",
-        "description": "",
-        "isImage": true
-    },
-    {
-        "id": 151,
-        "title": "",
-        "category": "Documentary",
-        "thumbnail": "https://i.ibb.co/ycJdbmHd/0A6A0048.jpg",
-        "duration": "",
-        "description": "",
-        "isImage": true
-    },
-    {
-        "id": 159,
-        "title": "",
-        "category": "Documentary",
-        "thumbnail": "DIRECT_IMAGE_URL_HERE",
-        "duration": "",
-        "description": "",
-        "isImage": true
-    },
-    {
-        "id": 152,
-        "title": "",
-        "category": "Documentary",
-        "thumbnail": "https://i.ibb.co/vxvmB4Bh/ROBZ4039-1.jpg",
-        "duration": "",
-        "description": "",
-        "isImage": true
-    },
-    {
-        "id": 153,
-        "title": "",
-        "category": "Documentary",
-        "thumbnail": "https://i.ibb.co/GjDkkVk/122A8338.jpg",
-        "duration": "",
-        "description": "",
-        "isImage": true
-    },
-    {
-        "id": 154,
-        "title": "",
-        "category": "Documentary",
-        "thumbnail": "https://i.ibb.co/JjGnwk8d/tri00448-52935783774-o.jpg",
-        "duration": "",
-        "description": "",
-        "isImage": true
-    },
-    {
-        "id": 155,
-        "title": "",
-        "category": "Documentary",
-        "thumbnail": "https://i.ibb.co/Q3Fsm2Z5/122-A7406122-A7406.jpg",
-        "duration": "",
-        "description": "",
-        "isImage": true
-    },
-    {
-        "id": 156,
-        "title": "",
-        "category": "Documentary",
-        "thumbnail": "https://i.ibb.co/G39WYDfN/DJI-20240909165429-0796-D.jpg",
-        "duration": "",
-        "description": "",
-        "isImage": true
-    },
-    {
-        "id": 157,
-        "title": "",
-        "category": "Documentary",
-        "thumbnail": "https://i.ibb.co/s9RG1DB3/122A8492.jpg",
-        "duration": "",
-        "description": "",
-        "isImage": true
-    },
-    {
-        "id": 158,
-        "title": "",
-        "category": "Documentary",
-        "thumbnail": "https://i.ibb.co/8nchhL86/122A9149.jpg",
         "duration": "",
         "description": "",
         "isImage": true
