@@ -45,9 +45,9 @@ export function optimizeImage(url: string | undefined, options: OptimizeOptions 
     const encodedUrl = encodeURIComponent(url);
     let optimizedUrl = `https://images.weserv.nl/?url=${encodedUrl}`;
 
-    // Apply width constraints
+    // Apply width constraints without upscaling smaller source images
     if (width) {
-      optimizedUrl += `&w=${width}`;
+      optimizedUrl += `&w=${width}&we`;
     }
 
     // Apply height constraints
